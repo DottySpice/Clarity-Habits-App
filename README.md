@@ -1,4 +1,6 @@
 # Clarity Habits
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/82561ab9-79dc-4828-ab93-e0f2e83bdb4c" />
+
 
 ### Clarity Habits is a minimalist, local-first habit tracker for Android. Built with Flutter, it helps you build consistent routines, track streaks, and visualize your progress over time with complete offline privacy.
 
